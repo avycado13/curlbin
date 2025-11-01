@@ -1,0 +1,3 @@
+- This repository contains a minimal curl-friendly pastebin called curlbin.
+- When scaffolding or editing files, keep changes minimal and focused.
+- Follow the checklist in the project's root README when applicable.
